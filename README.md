@@ -495,6 +495,10 @@ through the proxy username. Route Telemaco through it with the global
 `--proxy` flag. Discount codes: `TELEMACO35` (35% off mobile and residential),
 `TELEMACO40` (40% off ISP and static).
 
+**Sponsored:** [Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=telemaco_github_sponsorship)
+provides residential, mobile, ISP, and datacenter proxies, along with scraping
+and automation tools. Use code `TELEMACO10` for 10% off residential proxies.
+
 ## License
 
 Telemaco is licensed under the [Apache License, Version 2.0](LICENSE). It is
